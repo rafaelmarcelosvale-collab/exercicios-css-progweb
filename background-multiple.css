@@ -1,0 +1,9 @@
+body {
+    background-image: url('https://www.calliaweb.co.uk/wp-content/uploads/2015/10/600x400.jpg'), url('https://www.calliaweb.co.uk/wp-content/uploads/2015/10/450x300.jpg');
+    background-size: 60%, 30%;
+    background-position: left top, right bottom;
+    background-repeat: no-repeat;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
